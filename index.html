@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wscube Tech: Online Certification</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style2.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="shortcut icon" href="images/wscube-fav.jpg" type="image/x-icon">
+
+</head>
+
+<body>
+
+  <!-- navbar -->
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+
+        <!-- Logo -->
+        <a class="navbar-brand ms-5" href="#">
+
+          <img src="https://www.wscubetech.com/images/ws-cube-white-logo.svg" class="ws_logo" height="55">
+
+        </a>
+
+        <!-- Toggle -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+          <img src="https://deen3evddmddt.cloudfront.net/images/mobile-menu-icon.svg" class="toggle" alt="">
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+          <ul class="navbar-nav mx-auto align-items-center gap-5">
+
+            <!-- Dropdown 1 -->
+
+            <li class="nav-item-1  dropdown">
+              <button class="btn custom-dropdown dropdown-toggle" id="online_programs" data-bs-toggle="dropdown">
+                Online Programs
+              </button>
+            </li>
+            <!-- Dropdown 2 -->
+            <li class="nav-item dropdown">
+              <button id="oncampus_programs" class="btn custom-dropdown_2 dropdown-toggle" data-bs-toggle="dropdown">
+                On Campus Programs
+              </button>
+            </li>
+
+            <!-- Links -->
+            <li class="nav-item">
+              <a class="nav-link" href="#">Masterclass</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Free Resources</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Alumni</a>
+            </li>
+
+          </ul>
+
+          <!-- Right Side -->
+          <div class="ms-auto me-5">
+            <button onclick="login_page()" class="login_btn btn btn-outline-light">Login</button>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+  
+
+  <!-- this is hover boxn of online programs button -->
+  <div id="hover_box">
+    <div class="mega-box">
+
+      <!-- LEFT -->
+      <div class="left">
+
+        <div class="item active">
+          Digital Marketing <span>›</span>
+        </div>
+
+        <div class="item">
+          Data Science & Analytics
+          <span class="new">NEW</span>
+          <span>›</span>
+        </div>
+
+        <div class="item">
+          AI Programs
+          <span class="new">NEW</span>
+          <span>›</span>
+        </div>
+
+        <div class="item">Full Stack with AI Engineering <span>›</span></div>
+        <div class="item">Cyber Security <span>›</span></div>
+        <div class="item">App Development <span>›</span></div>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="right">
+
+        <h2>Digital Marketing</h2>
+
+        <div class="card-wrap">
+
+          <div class="card">
+            <div class="icon">
+              <img src="images/digital-marketing-icon.svg">
+            </div>
+            <p>Digital Marketing<br>Mentorship Program with AI</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">
+              <img src="images/performance-marketing-icon.svg">
+            </div>
+            <p>AI-Driven Performance Marketing Bootcamp</p>
+          </div>
+
+          <div class="card">
+            <div class="icon">
+              <img src="images/seo-specialist-icon.svg">
+            </div>
+            <p>SEO & AI Search Optimization Bootcamp</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+
+  <div id="oncampus_hover">
+
+    <div class="wrapper">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="city-item active">
+          <div class="city-left">
+            <span class="city-name">Jaipur</span>
+            <span class="badge-new">NEW</span>
+          </div>
+          <span class="arrow">›</span>
+        </div>
+        <div class="city-item">
+          <div class="city-left">
+            <span class="city-name">Jodhpur</span>
+            <span class="badge-new">NEW</span>
+          </div>
+          <span class="arrow">›</span>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="content">
+        <div class="section-title">Jaipur Campus Programs</div>
+        <div class="programs-grid">
+
+          <!-- Digital Marketing -->
+          <div class="program-card">
+            <div class="icon-wrap">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="18" fill="#fff3e0" />
+                <path d="M12 22 Q16 14 20 20 Q24 26 28 16" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round"
+                  fill="none" />
+                <circle cx="28" cy="16" r="3" fill="#f5a623" />
+                <path d="M14 27 L26 27" stroke="#2b3ef5" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <div class="program-name">Digital Marketing<br>Mentorship Program</div>
+          </div>
+
+          <!-- MERN Stack -->
+          <div class="program-card">
+            <div class="icon-wrap">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="10" width="28" height="20" rx="3" fill="#e8f0ff" />
+                <rect x="6" y="10" width="28" height="5" rx="3" fill="#2b3ef5" />
+                <circle cx="10" cy="12.5" r="1.2" fill="#fff" />
+                <circle cx="14" cy="12.5" r="1.2" fill="#fff" />
+                <circle cx="18" cy="12.5" r="1.2" fill="#fff" />
+                <path d="M13 21 L17 25 L13 29" stroke="#2b3ef5" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M19 21 L23 25 L19 29" stroke="#f5a623" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="program-name">MERN Stack<br>with AI Engineering</div>
+          </div>
+
+          <!-- Data Analytics -->
+          <div class="program-card">
+            <div class="icon-wrap">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="13" stroke="#2b3ef5" stroke-width="2.5" fill="none" />
+                <path d="M20 20 L20 7" stroke="#2b3ef5" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M20 20 L31 26" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="20" cy="20" r="3" fill="#2b3ef5" />
+              </svg>
+            </div>
+            <div class="program-name">Data Analytics<br>Mentorship Program</div>
+          </div>
+
+          <!-- Data Science & AI -->
+          <div class="program-card">
+            <span class="badge-new-card">NEW</span>
+            <div class="icon-wrap">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="12" stroke="#2b3ef5" stroke-width="2.5" fill="none" />
+                <ellipse cx="20" cy="20" rx="12" ry="6" stroke="#f5a623" stroke-width="2" fill="none"
+                  transform="rotate(60 20 20)" />
+                <ellipse cx="20" cy="20" rx="12" ry="6" stroke="#2b3ef5" stroke-width="2" fill="none"
+                  transform="rotate(-60 20 20)" />
+                <circle cx="20" cy="20" r="3" fill="#f5a623" />
+              </svg>
+            </div>
+            <div class="program-name">Data Science & AI<br>Mentorship Program</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="hero">
+      <h1>Don't Just Upskill, Get Career-ready, Get Hired</h1>
+      <p>Top Mentorship Programs in Tech, Marketing, & Data-Designed and Delivered by industry maestros.</p>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-icon"><img src="images/instructors-icon.svg" alt=""></div>
+          <div class="stat-text"><strong>1.5 Lakh+</strong><span>Aspirants<br>Mentored</span></div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon"><img src="images/courses-icon.svg" alt=""></div>
+          <div class="stat-text"><strong>1700+</strong><span>Cohorts<br>Delivered</span></div>
+        </div>
+        <div class="stat">
+          <div class="stat-icon"><img src="images/videos-icon.svg" alt=""></div>
+          <div class="stat-text"><strong>40+</strong><span>Industry<br>Mentors</span></div>
+        </div>
+      </div>
+      <div class="btns">
+        <button class="btn-primary">Explore Programs</button>
+        <button class="btn-outline">Book Mentor Session</button>
+      </div>
+    </div>
+    <!-- rounded photos -->
+    <div class="all-rounded-photos">
+      <div class="round-photo">
+        <img src="images/virat.jpg">
+      </div>
+      <div class="round-photo-2">
+        <img src="images/virat.jpg">
+      </div>
+      <div class="round-photo-3">
+        <img src="images/virat.jpg">
+      </div>
+      <div class="round-photo-4">
+        <img src="images/virat.jpg">
+      </div>
+      <div class="round-photo-5">
+        <img src="images/virat.jpg">
+      </div>
+      <div class="round-photo-6">
+        <img src="images/virat.jpg">
+      </div>
+      <div class="round-photo-7">
+        <img src="images/virat.jpg">
+      </div>
+      <div class="round-photo-8">
+        <img src="images/virat.jpg">
+      </div>
+      <div class="round-photo-9">
+        <img src="images/virat.jpg">
+      </div>
+      <div class="bg-img-1">
+        <img src="images/style-1.svg">
+      </div>
+      <div class="bg-img-2">
+        <img src="images/bg-star-1.svg">
+      </div>
+      <div class="bg-img-3">
+        <img src="images/bg-star-2.svg">
+      </div>
+      <div class="bg-img-4">
+        <img src="images/bg-star-3.svg">
+      </div>
+    </div>
+
+  </div>
+
+</header>
+
+<section class="middle">
+  <br>
+ <div class="hero-inner">
+    <h1 class="hero-title">Mentorship Programs</h1>
+    <p class="hero-subtitle">Choose your program, get certified,<br> and grab new career opportunities.</p>
+
+    <div class="tabs">
+      <button class="tab active" onclick="setActive(this)">Digital Marketing</button>
+      <button class="tab" onclick="setActive(this)">Data Analytics</button>
+      <button class="tab" onclick="setActive(this)">Web Development</button>
+      <button class="tab" onclick="setActive(this)">Cyber Security</button>
+      <button class="tab" onclick="setActive(this)">App Development</button>
+    </div>
+  </div>
+<br><br>
+  <div class="card-3">
+  <div class="card-left-3">
+    <img src="images/Screenshot 2026-05-05 001425.png" alt="Digital Marketing" />
+  </div>
+
+  <div class="card-right-3">
+
+    <div class="badge">✦ AI Powered</div>
+
+    <h2>Digital Marketing Mentorship Program</h2>
+
+    <p class="desc">Upskill and build a rewarding career with India's best digital marketing course. Learn live from top mentors, work on 21+ projects, and build a...</p>
+
+    <div class="tags">
+      <span class="tag">🏆 100% Placement Assistance</span>
+      <span class="tag">🔮 AI-Powered curriculum</span>
+      <span class="tag">📋 Real world case studies</span>
+    </div>
+
+    <div>
+      <div class="projects-label">Covered Projects</div>
+      <div class="logos-row">
+        <span class="logo nykaa">NYKAA</span>
+        <span class="logo upwork">upwork</span>
+        <span class="logo meta">∞ Meta</span>
+        <span class="logo">⋆ JioHotstar</span>
+        <span class="logo">📊 Google Analytics 4</span>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="stat-icon green">📅</div>
+        <div>
+          <div class="stat-label">Duration</div>
+          <div class="stat-value">20 Weeks</div>
+        </div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-icon orange">💰</div>
+        <div>
+          <div class="stat-label">Average salary</div>
+          <div class="stat-value">₹ 8.9 LPA</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn-primary-3">Download Curriculum</button>
+      <button class="btn-secondary-3">Learn More</button>
+    </div>
+
+  </div>
+</div>
+</section>
+<br><br><br><br>
+<section class="cd-section">
+
+  <!-- Decorative hex blobs -->
+  <svg class="cd-hex-blob" style="left:-40px; bottom:60px;" width="160" height="185" viewBox="0 0 160 185">
+    <polygon points="80,10 150,47.5 150,137.5 80,175 10,137.5 10,47.5" fill="#3a5af0"/>
+  </svg>
+  <svg class="cd-hex-blob" style="right:20px; top:200px;" width="90" height="104" viewBox="0 0 90 104">
+    <polygon points="45,5 85,28 85,76 45,99 5,76 5,28" fill="#3a5af0"/>
+  </svg>
+  <svg class="cd-hex-blob" style="left:320px; bottom:10px;" width="55" height="64" viewBox="0 0 55 64">
+    <polygon points="27,3 52,17 52,47 27,61 2,47 2,17" fill="#3a5af0"/>
+  </svg>
+
+  <div class="cd-inner">
+
+    <!-- LEFT -->
+    <div class="cd-left">
+      <h2>Explore Top Career Domains</h2>
+      <p>Discover career paths that truly resonate with your passion &amp; explore mentorship programs that align perfectly with you.</p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="cd-right">
+
+      <!-- Top row: 2 cards -->
+      <div class="cd-card-wrap">
+        <div class="cd-card">
+          <div class="cd-card-icon">
+            <!-- Digital Marketing icon -->
+            <svg viewBox="0 0 64 64">
+              <rect x="8" y="10" width="48" height="34" rx="3"/>
+              <line x1="24" y1="44" x2="20" y2="54"/>
+              <line x1="40" y1="44" x2="44" y2="54"/>
+              <line x1="18" y1="54" x2="46" y2="54"/>
+              <circle cx="44" cy="18" r="5"/>
+              <path d="M20 30 Q28 20 36 28 Q40 32 44 26"/>
+              <path d="M12 38 h40"/>
+            </svg>
+          </div>
+          <h3>Digital Marketing</h3>
+          <a href="#">See Programs &rsaquo;</a>
+        </div>
+      </div>
+
+      <div class="cd-card-wrap">
+        <div class="cd-card">
+          <div class="cd-card-icon">
+            <!-- Data Analytics icon -->
+            <svg viewBox="0 0 64 64">
+              <ellipse cx="32" cy="14" rx="20" ry="7"/>
+              <path d="M12 14 v12 c0 3.87 8.95 7 20 7s20-3.13 20-7 V14"/>
+              <path d="M12 26 v12 c0 3.87 8.95 7 20 7s20-3.13 20-7 V26"/>
+              <path d="M12 38 v8 c0 3.87 8.95 7 20 7s20-3.13 20-7 v-8"/>
+            </svg>
+          </div>
+          <h3>Data Analytics</h3>
+          <a href="#">See Programs &rsaquo;</a>
+        </div>
+      </div>
+
+      <!-- Bottom row: 3 cards -->
+      <div class="cd-bottom-row">
+        <div class="cd-card">
+          <div class="cd-card-icon">
+            <!-- Web Development icon -->
+            <svg viewBox="0 0 64 64">
+              <rect x="6" y="10" width="52" height="38" rx="3"/>
+              <line x1="6" y1="20" x2="58" y2="20"/>
+              <circle cx="13" cy="15" r="2" fill="#1a1a2e"/>
+              <circle cx="20" cy="15" r="2" fill="#1a1a2e"/>
+              <circle cx="27" cy="15" r="2" fill="#1a1a2e"/>
+              <path d="M22 32 l-8 6 8 6"/>
+              <path d="M42 32 l8 6-8 6"/>
+              <line x1="36" y1="28" x2="28" y2="44"/>
+              <!-- finger pointer -->
+              <path d="M30 52 q0 6 6 6 h4 q4 0 4-4 v-6 h-4 v-4 q0-2-2-2h-2 q-2 0-2 2v4 h-4 z"/>
+            </svg>
+          </div>
+          <h3>Web Development</h3>
+          <a href="#">See Programs &rsaquo;</a>
+        </div>
+
+        <div class="cd-card">
+          <div class="cd-card-icon">
+            <!-- Cyber Security icon -->
+            <svg viewBox="0 0 64 64">
+              <path d="M32 6 L54 16 V32 C54 44 44 54 32 58 C20 54 10 44 10 32 V16 Z"/>
+              <circle cx="32" cy="30" r="8"/>
+              <line x1="32" y1="22" x2="32" y2="16"/>
+              <line x1="32" y1="38" x2="32" y2="44"/>
+              <line x1="24" y1="30" x2="18" y2="30"/>
+              <line x1="40" y1="30" x2="46" y2="30"/>
+            </svg>
+          </div>
+          <h3>Cyber Security</h3>
+          <a href="#">See Programs &rsaquo;</a>
+        </div>
+
+        <div class="cd-card">
+          <div class="cd-card-icon">
+            <!-- App Development icon -->
+            <svg viewBox="0 0 64 64">
+              <rect x="20" y="6" width="24" height="42" rx="4"/>
+              <line x1="20" y1="14" x2="44" y2="14"/>
+              <line x1="20" y1="40" x2="44" y2="40"/>
+              <circle cx="32" cy="46" r="2" fill="#1a1a2e"/>
+              <!-- notification badge -->
+              <circle cx="42" cy="10" r="6" fill="white" stroke="#1a1a2e" stroke-width="1.5"/>
+              <line x1="42" y1="7" x2="42" y2="11"/>
+              <line x1="42" y1="12" x2="42" y2="13"/>
+            </svg>
+          </div>
+          <h3>App Development</h3>
+          <a href="#">See Programs &rsaquo;</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<br>
+<section>
+  <div class="in-header">
+  <h2>Our Impact Numbers</h2>
+  <p>Join our rapidly growing learning community and acquire real-world skills.</p>
+</div>
+ 
+<!-- Main Grid -->
+<div class="in-grid">
+ 
+  <!-- LEFT -->
+  <div class="in-left">
+ 
+    <!-- Blue card -->
+    <div class="in-card-blue">
+      <div class="in-big-num">150K+</div>
+      <div class="in-label">Students Trained</div>
+      <div class="in-desc">Empowering futures through skilled students trained by our EdTech expertise</div>
+    </div>
+ 
+    <!-- Orange + Pink cards -->
+    <div class="in-small-row">
+      <div class="in-card-orange">
+        <div class="in-card-icon">👤</div>
+        <div class="in-small-num">3K+</div>
+        <div class="in-small-label">Interns</div>
+      </div>
+      <div class="in-card-pink">
+        <div class="in-card-icon">🌐</div>
+        <div class="in-small-num">100+</div>
+        <div class="in-small-label">Training Domains</div>
+      </div>
+    </div>
+ 
+  </div>
+ 
+  <!-- RIGHT -->
+  <div class="in-right">
+ 
+    <!-- Photo collage card -->
+    <div class="in-card-photos">
+      <!-- Small hex left -->
+      <div class="in-hex-photo">
+        <img src="https://images.unsplash.com/photo-1529912626516-e58b23f44f1d?w=200&h=230&fit=crop&crop=face" alt="student"/>
+      </div>
+ 
+      <!-- Big center hex -->
+      <div class="in-hex-photo in-hex-big">
+        <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=260&h=300&fit=crop&crop=face" alt="student"/>
+      </div>
+ 
+      <!-- Deco hex -->
+      <div class="in-hex-deco"></div>
+ 
+      <!-- Another hex photo -->
+      <div class="in-hex-photo">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=200&h=230&fit=crop&crop=face" alt="student"/>
+      </div>
+ 
+      <!-- Deco hex small -->
+      <div class="in-hex-deco" style="width:28px;height:32px;"></div>
+    </div>
+ 
+    <!-- YouTube card -->
+    <div class="in-card-yt">
+      <div class="in-card-yt-inner">
+        <div class="in-yt-num">4M+</div>
+        <div class="in-yt-label">Learners On <span>YouTube</span></div>
+        <div class="in-yt-sub">@wscubetech | 5K Videos</div>
+      </div>
+    </div>
+ 
+  </div>
+ 
+</div>
+<br><br>
+<div class="pr-banner">
+ 
+  <!-- Yellow Left -->
+  <div class="pr-left">
+    <h3>Placement Report 2025-26</h3>
+    <p>Get the complete report to explore all program outcomes.</p>
+  </div>
+ 
+  <!-- Stats -->
+  <div class="pr-stats">
+    <div class="pr-stat">
+      <div class="pr-stat-num">90%</div>
+      <div class="pr-stat-label">Median Hike</div>
+    </div>
+ 
+    <div class="pr-divider"></div>
+ 
+    <div class="pr-stat">
+      <div class="pr-stat-num">280+</div>
+      <div class="pr-stat-label">Students Placed</div>
+    </div>
+ 
+    <div class="pr-divider"></div>
+ 
+    <div class="pr-stat">
+      <div class="pr-stat-num">₹18 LPA</div>
+      <div class="pr-stat-label">Highest Package</div>
+    </div>
+  </div>
+ 
+  <!-- Button -->
+  <button class="pr-btn">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-7 2h14v2H5v-2z"/>
+    </svg>
+    Download Report
+  </button>
+</div>
+</section>
+<br><br>
+<section class="middle">
+  <br>
+ <div class="hero-inner">
+    <h1 class="hero-title">Explore Your Career Fit</h1>
+    <p class="hero-subtitle">Grab actionable career insights with recommended  <br>mentorship programs designed to turn your passion into a profession.</p>
+
+    <div class="tabs">
+      <button class="tab active" onclick="setActive(this)">Digital Marketing</button>
+      <button class="tab" onclick="setActive(this)">Data Analytics</button>
+      <button class="tab" onclick="setActive(this)">Web Development</button>
+      <button class="tab" onclick="setActive(this)">Cyber Security</button>
+      <button class="tab" onclick="setActive(this)">App Development</button>
+    </div>
+  </div>
+  </section>
+ <footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+
+      <!-- Logo + About -->
+      <div class="footer-col">
+        <h2 class="logo"><img src="https://deen3evddmddt.cloudfront.net/images/ws-cube-white-logo.svg" alt="" srcset=""></h2>
+        <p>Elevate Your Learning Journey with Cutting-Edge Education Technology.</p>
+
+        <div class="social-icons">
+          <a href="#">T</a>
+          <a href="#">I</a>
+          <a href="#">L</a>
+          <a href="#">Y</a>
+          <a href="#">F</a>
+        </div>
+      </div>
+
+      <!-- Company -->
+      <div class="footer-col">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">WsCube Tech Blog</a></li>
+          <li><a href="#">Masterclass</a></li>
+        </ul>
+      </div>
+
+      <!-- Programs -->
+      <div class="footer-col">
+        <h3>Our Programs</h3>
+        <ul>
+          <li><a href="#">Digital Marketing</a></li>
+          <li><a href="#">Data Analytics</a></li>
+          <li><a href="#">Web Development</a></li>
+          <li><a href="#">Cyber Security</a></li>
+          <li><a href="#">App Development</a></li>
+        </ul>
+      </div>
+
+      <!-- Support -->
+      <div class="footer-col">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">FAQ's</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <!-- Popular Courses -->
+    <div class="footer-links">
+      <h3>Popular Courses</h3>
+      <p>
+        Digital Marketing Course | Data Analytics Course | Full Stack Development | 
+        Performance Marketing | SEO Course | Ethical Hacking | App Development
+      </p>
+    </div>
+
+    <hr>
+
+    <!-- Free Courses -->
+    <div class="footer-links">
+      <h3>Free Courses</h3>
+      <p>
+        Semrush Course | Google Tag Manager | Blogging | Photoshop | Video Editing | 
+        AngularJS | Shopify | Django | Email Marketing | Affiliate Marketing
+      </p>
+    </div>
+
+  </div>
+
+<section class="footer-links-section">
+  <div class="container">
+
+    <!-- Free Tutorials -->
+    <div class="link-block">
+      <h3>Free Tutorials & Programs</h3>
+      <p>
+        <a href="#">DSA Tutorial</a> |
+        <a href="#">Python Tutorial</a> |
+        <a href="#">JavaScript Tutorial</a> |
+        <a href="#">C Tutorial</a> |
+        <a href="#">C++ Tutorial</a> |
+        <a href="#">HTML Tutorial</a> |
+        <a href="#">Java Tutorial</a> |
+        <a href="#">SQL Tutorial</a> |
+        <a href="#">CSS Tutorial</a>
+      </p>
+
+      <p>
+        <a href="#">Python Programs</a> |
+        <a href="#">Java Programs</a> |
+        <a href="#">JavaScript Programs</a> |
+        <a href="#">C Programs</a> |
+        <a href="#">C++ Programs</a>
+      </p>
+    </div>
+
+    <hr>
+
+    <!-- Compilers -->
+    <div class="link-block">
+      <h3>Online Compilers</h3>
+      <p>
+        <a href="#">Python Compiler</a> |
+        <a href="#">Java Compiler</a> |
+        <a href="#">JavaScript Compiler</a> |
+        <a href="#">HTML Editor</a> |
+        <a href="#">C Compiler</a> |
+        <a href="#">C++ Compiler</a> |
+        <a href="#">SQL Compiler</a>
+      </p>
+    </div>
+
+    <hr>
+
+    <!-- Interview -->
+    <div class="link-block">
+      <h3>Interview Questions</h3>
+      <p>
+        <a href="#">HTML Interview Questions</a> |
+        <a href="#">CSS Interview Questions</a> |
+        <a href="#">PHP Interview Questions</a> |
+        <a href="#">JavaScript Interview Questions</a> |
+        <a href="#">Flutter Interview Questions</a> |
+        <a href="#">Data Structure Interview Questions</a>
+      </p>
+
+      <p>
+        <a href="#">Java Interview Questions</a> |
+        <a href="#">MySQL Interview Questions</a> |
+        <a href="#">Python Interview Questions</a> |
+        <a href="#">DBMS Interview Questions</a> |
+        <a href="#">Power BI Interview Questions</a>
+      </p>
+
+      <p>
+        <a href="#">ReactJS Interview Questions</a> |
+        <a href="#">C Interview Questions</a> |
+        <a href="#">Django Interview Questions</a> |
+        <a href="#">Email Marketing Interview Questions</a> |
+        <a href="#">Content Writing Interview Questions</a> |
+        <a href="#">NodeJS Interview Questions</a>
+      </p>
+
+      <p>
+        <a href="#">SEO Interview Questions</a> |
+        <a href="#">OOPS Interview Questions</a> |
+        <a href="#">SQL Interview Questions</a> |
+        <a href="#">Digital Marketing Interview Questions</a>
+      </p>
+    </div>
+
+    <hr>
+
+    <!-- Digital Marketing -->
+    <div class="link-block">
+      <h3>Everything You Need to Succeed in Digital Marketing</h3>
+      <p>
+        <a href="#">What is Digital Marketing?</a> |
+        <a href="#">What is Performance Marketing?</a> |
+        <a href="#">What is SEO?</a> |
+        <a href="#">What is PPC Marketing?</a> |
+        <a href="#">What is Search Engine Marketing?</a> |
+        <a href="#">What is Google Ads?</a>
+      </p>
+
+      <p>
+        <a href="#">What is E-Mail Marketing?</a> |
+        <a href="#">What is Affiliate Marketing?</a> |
+        <a href="#">What is 360° Digital Marketing?</a>
+      </p>
+    </div>
+
+  </div>
+</section>
+</footer>
+
+
+
+
+
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+    integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
